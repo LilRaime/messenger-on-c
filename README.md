@@ -9,8 +9,8 @@ PostrgreSQL та GTK3.
 
 2. **Клонувати репозиторій**
    ```bash
-   git clone https://github.com/LilRaime/
-   cd
+   git clone https://github.com/LilRaime/messenger-on-c
+   cd messenger-on-c
 
 3. **Створити базу даних**
    ```bash
